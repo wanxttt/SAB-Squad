@@ -4,3 +4,4 @@
 * **Persistent Reminders:** Audio-visual alerts that only stop upon patient acknowledgement.
 * **Safe Delivery:** Physically transports medication to reduce patient mobility strain.
 * **Future-Ready:** Planned integration with mobile apps for real-time caregiver monitoring.
+* 
